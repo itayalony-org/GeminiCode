@@ -12,6 +12,7 @@ const server = http.createServer((req, res) => {
   } else if (req.url === '/') {
     res.statusCode = 200;
     res.setHeader('Content-Type', 'text/plain');
+    console.log('app is running well');
     res.end('Hello, World!\n');
   } else {
     res.statusCode = 404;
@@ -23,4 +24,3 @@ const server = http.createServer((req, res) => {
 server.listen(port, hostname, () => {
   console.log(`Server running at http://${hostname}:${port}/`);
 });
-
